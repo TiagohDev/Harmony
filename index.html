@@ -1,186 +1,218 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Harmony - Ambientes Planejados</title>
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Adicionando o FontAwesome para os ícones -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    <!-- Adicionando a nova fonte para o nome da empresa -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-    <!-- CABEÇALHO -->
-    <header>
-        <div class="container header-container">
-            <!-- 1. Logo na esquerda -->
-            <a href="#" class="logo">
-                <img src="assets/img/logo.jpg" alt="Harmony Ambientes Planejados" class="logo-img">
-            </a>
-            
-            <!-- 2. Menu perfeitamente centralizado -->
-            <nav class="menu-navegacao">
-                <ul class="nav-links">
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
-
-            <!-- 3. Espaçador invisível na direita (para manter o equilíbrio do flexbox) -->
-            <div class="header-spacer"></div>
-        </div>
-    </header>
-
-    <!-- PRIMEIRA PARTE: SOBRE NÓS E ESTATÍSTICAS -->
-    <section id="sobre" class="section-sobre">
-        <div class="container">
-            <!-- Imagem de destaque (Hero) -->
-            <div class="hero-image">
-                <!-- Coloque uma foto bonita de um ambiente aqui -->
-                <img src="assets/Img/imagen_sb.webp" alt=" planejados de alto padrão">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <title>Harmony – Ambientes Planejados</title>
+        <meta
+            name="claude:search"
+            content="Vitrine digital da Harmony, marcenaria de móveis planejados no Distrito Federal. A pessoa vê três móveis em 3D que gira com o mouse, troca o acabamento e abre as portas, e monta um pedido de orçamento enviado por WhatsApp. Visual escuro e elegante com vermelho e cinza da marca; parecido com um site de marcenaria premium."
+        />
+        <link
+            rel="icon"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🪑%3C/text%3E%3C/svg%3E"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+    </head>
+    <body>
+        <header>
+            <div class="wrap hd">
+                <a href="#topo" aria-label="Harmony"
+                    ><img src="assets/img/logo.jpg" alt="Harmony ambientes planejados"
+                /></a>
+                <nav>
+                    <a href="#configurador">Configurador</a><a href="#orcamento">Orçamento</a
+                    ><a href="#clientes">Clientes</a
+                    ><a class="btn" href="#orcamento">Pedir orçamento</a>
+                </nav>
             </div>
-            
-            <div class="sobre-conteudo">
-                <h1>Harmonia e Qualidade em Cada Detalhe</h1>
-                <p>Na Harmony, transformamos espaços em verdadeiros lares. Somos especialistas em móveis planejados que unem design sofisticado, durabilidade e funcionalidade. Nosso compromisso é entregar não apenas armários, mas soluções inteligentes que se adaptam ao seu estilo de vida.</p>
-                
-                <div class="estatisticas">
-                    <div class="dado">
-                        <h3>+2.500</h3>
-                        <p>Armários Montados</p>
-                    </div>
-                    <div class="dado">
-                        <h3>+10</h3>
-                        <p>Cidades no DF atendidas (Plano Piloto, Águas Claras, Taguatinga, etc.)</p>
-                    </div>
-                    <div class="dado">
-                        <h3>100%</h3>
-                        <p>Satisfação e Garantia</p>
-                    </div>
+        </header>
+
+        <section class="hero" id="topo">
+            <div class="wrap">
+                <h1>Móveis planejados que cabem na sua rotina</h1>
+                <p>
+                    Projeto 3D, fabricação própria e montagem cuidadosa em todo o Distrito Federal.
+                    Brinque com o acabamento antes de pedir o seu.
+                </p>
+                <div class="cta">
+                    <a class="btn" href="#configurador">Ver móveis em 3D</a
+                    ><a class="btn ghost" href="#orcamento">Pedir orçamento</a>
                 </div>
             </div>
-        </div>
-    </section>
+            <div class="hint">Mova o cursor para acender o ambiente</div>
+        </section>
 
- <!-- SEGUNDA PARTE: CARROSSEL DE PROJETOS -->
-    <section id="projetos" class="section-projetos">
-        <div class="container">
-            <h2>Nossos Projetos</h2>
-            
-            <div class="carrossel-wrapper">
-                <button class="btn-carrossel prev" onclick="moverCarrossel(-1)">&#10094;</button>
-                
-                <div class="carrossel-container" id="carrossel">
-                    <!-- Slide 1 -->
-                    <div class="projeto-slide active">
-                        <div class="imagem-wrapper">
-                            <!-- Troque o link pelas suas fotos -->
-                            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Cozinha">
+        <section class="blk" id="configurador">
+            <div class="wrap">
+                <div class="head">
+                    <h2>Gire os móveis, troque a cor e abra as portas</h2>
+                    <p>
+                        Arraste o móvel para girar, escolha o acabamento e acenda a fita de LED. O
+                        que você escolher segue junto no seu pedido de orçamento.
+                    </p>
+                </div>
+                <div class="conf">
+                    <div class="viewer">
+                        <div class="tg mtabs" id="mtabs" role="group" aria-label="Escolha o móvel">
+                            <button aria-pressed="true">Painel de TV</button>
+                            <button aria-pressed="false">Guarda-roupa</button>
+                            <button aria-pressed="false">Cozinha</button>
                         </div>
-                        <div class="legenda-projeto">Cozinha Moderna em Águas Claras</div>
-                    </div>
-                    
-                    <!-- Slide 2 -->
-                    <div class="projeto-slide">
-                        <div class="imagem-wrapper">
-                            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Quarto">
+                        <div class="stage" id="stage">
+                            <canvas
+                                id="cv"
+                                tabindex="0"
+                                role="img"
+                                aria-label="Móvel planejado em 3D. Arraste para girar ou use as setas do teclado."
+                            ></canvas>
+                            <p class="drag">Arraste para girar</p>
                         </div>
-                        <div class="legenda-projeto">Dormitório Casal no Plano Piloto</div>
                     </div>
-                    
-                    <!-- Slide 3 -->
-                    <div class="projeto-slide">
-                        <div class="imagem-wrapper">
-                            <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Sala">
+                    <div class="ctrl">
+                        <h3>Acabamento</h3>
+                        <div class="sw" id="sw"></div>
+                        <p class="name" id="cname"></p>
+                        <h3>Iluminação</h3>
+                        <div class="tg">
+                            <button id="led" aria-pressed="false">Fita de LED</button
+                            ><button id="all" aria-pressed="false">Abrir portas</button>
                         </div>
-                        <div class="legenda-projeto">Home Theater no Noroeste</div>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <button class="btn-carrossel next" onclick="moverCarrossel(1)">&#10095;</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- TERCEIRA PARTE: AVALIAÇÕES -->
-    <section id="avaliacoes" class="section-avaliacoes">
-        <div class="container">
-            <h2>O que nossos clientes dizem</h2>
-            <div class="avaliacoes-grid">
-                <div class="avaliacao-card">
-                    <div class="estrelas">★★★★★</div>
-                    <p>"Fiz minha cozinha em Águas Claras e ficou impecável. A montagem foi rápida e a qualidade do MDF é excelente."</p>
-                    <strong>- Mariana S.</strong>
+        <section class="blk quote" id="orcamento">
+            <div class="wrap">
+                <div class="head">
+                    <h2>Monte seu pedido em 30 segundos</h2>
+                    <p>
+                        Escolha o ambiente e a região. Enviamos tudo pronto para o nosso WhatsApp.
+                    </p>
                 </div>
-                <div class="avaliacao-card">
-                    <div class="estrelas">★★★★★</div>
-                    <p>"Atendimento de primeira! Cumpriram o prazo certinho no meu apartamento no Noroeste. Recomendo muito a Harmony."</p>
-                    <strong>- Carlos M.</strong>
-                </div>
-                <div class="avaliacao-card">
-                    <div class="estrelas">★★★★★</div>
-                    <p>"Transformaram minha sala. O projeto 3D ficou idêntico à realidade. Os montadores são muito caprichosos."</p>
-                    <strong>- Juliana P.</strong>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- RODAPÉ -->
-   <!-- RODAPÉ -->
-    <footer id="contato">
-        <div class="container footer-container">
-            <div class="footer-logo">
-                <img src="assets/img/logo.jpg" alt="Harmony Ambientes Planejados">
-            </div>
-            
-            <div class="footer-links">
-                <h4>Navegação</h4>
-                <ul>
-                    <li><a href="#sobre">Sobre Nós</a></li>
-                    <li><a href="#projetos">Projetos Recentes</a></li>
-                    <li><a href="#avaliacoes">Avaliações</a></li>
-                </ul>
-            </div>
-            
-            <div class="footer-contato">
-                <h4>Fale Conosco</h4>
-                <p><i class="fas fa-map-marker-alt"></i> Atendemos todo o DF</p>
-                
-                <div class="redes-sociais">
-                    <!-- Link do WhatsApp (Mude o número no href) -->
-                    <a href="https://wa.me/5561999999999" target="_blank" class="contato-link" title="Falar no WhatsApp">
-                        <i class="fab fa-whatsapp"></i> (61) 99999-9999
-                    </a>
-                    
-                    <!-- Link do Instagram -->
-                    <a href="https://instagram.com/suamarcenaria" target="_blank" class="contato-link" title="Nosso Instagram">
-                        <i class="fab fa-instagram"></i> @harmonyplanejados
-                    </a>
-                    
-                    <!-- Link do E-mail -->
-                    <a href="mailto:contato@harmonymoveis.com.br" class="contato-link" title="Enviar E-mail">
-                        <i class="fas fa-envelope"></i> contato@harmonymoveis.com.br
-                    </a>
+                <div class="qgrid">
+                    <div>
+                        <label>Ambiente</label>
+                        <div class="chips" id="amb"></div>
+                        <label for="cid">Onde você mora</label>
+                        <select id="cid">
+                            <option>Plano Piloto</option>
+                            <option>Águas Claras</option>
+                            <option>Noroeste</option>
+                            <option>Taguatinga</option>
+                            <option>Outra cidade do DF</option>
+                        </select>
+                        <label for="nm">Seu nome</label>
+                        <input id="nm" placeholder="Como podemos te chamar?" autocomplete="name" />
+                    </div>
+                    <div class="sum">
+                        <h3>Resumo do pedido</h3>
+                        <ul id="resumo"></ul>
+                        <a class="btn" id="send" href="#" target="_blank" rel="noopener"
+                            >Enviar pelo WhatsApp</a
+                        >
+                    </div>
                 </div>
             </div>
-        </div>
-        
-        <div class="footer-bottom">
-            <p>&copy; 2026 Harmony Ambientes Planejados. Todos os direitos reservados.</p>
-        </div>
-    </footer>
+        </section>
 
-    <script src="js/script.js"></script>
-    
-</body>
-</html>
-</body>
+        <section class="blk">
+            <div class="wrap">
+                <div class="stats">
+                    <div><b data-n="2500">+0</b><span>armários montados</span></div>
+                    <div><b data-n="10">+0</b><span>cidades atendidas no DF</span></div>
+                    <div><b data-n="100" data-s="%">0%</b><span>satisfação e garantia</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="blk" id="clientes" style="padding-top: 20px">
+            <div class="wrap">
+                <div class="head"><h2>Quem já tem um ambiente Harmony</h2></div>
+                <div class="rev">
+                    <blockquote>
+                        <p>
+                            “Fiz minha cozinha em Águas Claras e ficou impecável. A montagem foi
+                            rápida e a qualidade do MDF é excelente.”
+                        </p>
+                        <cite>Mariana S.</cite>
+                    </blockquote>
+                    <blockquote>
+                        <p>
+                            “Atendimento de primeira! Cumpriram o prazo certinho no meu apartamento
+                            no Noroeste.”
+                        </p>
+                        <cite>Carlos M.</cite>
+                    </blockquote>
+                    <blockquote>
+                        <p>
+                            “Transformaram minha sala. O projeto 3D ficou idêntico à realidade e os
+                            montadores são muito caprichosos.”
+                        </p>
+                        <cite>Juliana P.</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contato">
+            <div class="wrap">
+                <div class="fg">
+                    <img src="assets/img/logo.jpg" alt="Harmony" />
+                    <div>
+                        <h4>Navegação</h4>
+                        <a href="#configurador">Configurador</a><a href="#orcamento">Orçamento</a
+                        ><a href="#clientes">Clientes</a>
+                    </div>
+                    <div>
+                        <h4>Fale conosco</h4>
+                        <div class="social">
+                            <a
+                                class="i-wa"
+                                href="https://wa.me/5561999999999"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="WhatsApp"
+                                title="WhatsApp"
+                                ><i class="fa-brands fa-whatsapp"></i
+                            ></a>
+                            <a
+                                class="i-ig"
+                                href="https://instagram.com/harmonyplanejados"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="Instagram"
+                                title="Instagram"
+                                ><i class="fa-brands fa-instagram"></i
+                            ></a>
+                            <a
+                                class="i-ml"
+                                href="mailto:contato@harmonymoveis.com.br"
+                                aria-label="E-mail"
+                                title="E-mail"
+                                ><i class="fa-solid fa-envelope"></i
+                            ></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="fb">© 2026 Harmony Ambientes Planejados. Atendemos todo o DF.</div>
+            </div>
+        </footer>
+        <a class="wa" href="https://wa.me/5561999999999" target="_blank" rel="noopener"
+            >Falar no WhatsApp</a
+        >
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+        <script src="js/moveis3d.js"></script>
+        <script src="script.js"></script>
+    </body>
 </html>
