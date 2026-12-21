@@ -1,43 +1,42 @@
 /* =====================================================
    CONFIGURAÇÕES: edite aqui os dados da Harmony
    ===================================================== */
-var ENDERECO = "Brasília, DF"; // TROQUE pelo endereço completo da loja (rua, número, cidade, CEP)
-var TELEFONE = "(61) 99999-9999";
-var WHATSAPP = "5561999999999"; // só números, com 55 + DDD
+var ENDERECO = "Av. das Castanheiras, 980 — Lj A3 (Edif. Acqua Norte), Águas Claras, Brasília — DF"; 
+var TELEFONE = " (61) 3024-1695";
+var WHATSAPP = "556130241695 "; 
 var EMAIL = "contato@harmonymoveis.com.br";
-var INSTAGRAM = "https://instagram.com/harmonyplanejados";
+var INSTAGRAM = "https://www.instagram.com/harmonyambientes";
 
-// Link da página da Harmony no Google (abra a empresa no Google Maps e copie o link "Compartilhar")
-var GOOGLE_URL = "https://www.google.com/maps/search/?api=1&query=Harmony+Ambientes+Planejados";
+var GOOGLE_URL = "https://share.google/GBnnhuKpUiLVP4NCo";
 
 // Fotos do carrossel: coloque os arquivos em assets/img/projetos/ e adicione uma linha por foto
 var FOTOS = [
     { src: "img/quarto.webp", legenda: "Roupeiro Com Led" },
     { src: "img/cozinha.jpeg", legenda: "Cozinha" },
-     { src: "img/SetUp.Jpeg", legenda: "Escritorio" },
-      { src: "img/sala_d_jantar.webp", legenda: "Sala de Jantar" },
-    // { src: "assets/img/projetos/cozinha-1.jpg", legenda: "Cozinha planejada em Águas Claras" },
-    // { src: "assets/img/projetos/quarto-1.jpg", legenda: "Dormitório de casal no Plano Piloto" },
-];
+    { src: "img/SetUp.Jpeg", legenda: "Escritorio" },
+    { src: "img/sala_d_jantar.webp", legenda: "Sala de Jantar" },
+    { src: "img/banheiro.Jpeg", legenda: "Banheiro" },
+    { src: "img/ap_01.webp", legenda: "Apartamento" },
+]
 
 // Avaliações: copie do Google o nome, a nota e o texto de cada cliente.
 // Quando forem avaliações reais do Google, mude FONTE_GOOGLE para true.
 var FONTE_GOOGLE = false;
 var AVALIACOES = [
     {
-        nome: "Mariana S.",
+        nome: "Bianca Oliveira Nunes.",
         nota: 5,
-        texto: "Fiz minha cozinha em Águas Claras e ficou impecável. A montagem foi rápida e a qualidade do MDF é excelente.",
+        texto: "Eu contratei a empresa Harmony por indicação de uma colega de trabalho. Ressalto que o orçamento foi o mais barato. Em contrapartida os móveis são muito bem feitos e as ferragens de excelente qualidade. O acabamento me surpreendeu. A montagem foi realizada pelo Victor Sousa, e os móveis só foram entregues quando todas as imperfeições foram sanadas. Cumpriram o prazo para entrega. Fiquei muito satisfeita.",
     },
     {
-        nome: "Carlos M.",
+        nome: "Carlos Calango.",
         nota: 5,
-        texto: "Atendimento de primeira! Cumpriram o prazo certinho no meu apartamento no Noroeste. Recomendo muito a Harmony.",
+        texto: "Estou bastante satisfeito com os móveis que eles fizeram, ao todo foram armários dos banheiros, cozinha completa, sapateira e armários da churrasqueira. Material de ótima qualidade e duradouros que com certeza vão durar muitos anos, você nota a diferença ao ver e manusear que são de boa qualidade.",
     },
     {
-        nome: "Juliana P.",
+        nome: "David Porto.",
         nota: 5,
-        texto: "Transformaram minha sala. O projeto 3D ficou idêntico à realidade. Os montadores são muito caprichosos.",
+        texto: "Empresa com excelente custo-benefício na confecção de armários planejados. Dedicada à satisfação dos clientes. Eu sou o tipo do cliente chato, indeciso, atento aos detalhes, e todos os funcionários foram sempre atenciosos e pacientes.Em um setor de alto custo como é esse de armários planejados confesso que fiquei impressionado com a qualidade e aparência.",
     },
 ];
 
