@@ -12,7 +12,10 @@ var GOOGLE_URL = "https://www.google.com/maps/search/?api=1&query=Harmony+Ambien
 
 // Fotos do carrossel: coloque os arquivos em assets/img/projetos/ e adicione uma linha por foto
 var FOTOS = [
-    { src: "assets/img/fundo-sala.jpg", legenda: "Home theater planejado" },
+    { src: "img/quarto.webp", legenda: "Roupeiro Com Led" },
+    { src: "img/cozinha.jpeg", legenda: "Cozinha" },
+     { src: "img/SetUp.Jpeg", legenda: "Escritorio" },
+      { src: "img/sala_d_jantar.webp", legenda: "Sala de Jantar" },
     // { src: "assets/img/projetos/cozinha-1.jpg", legenda: "Cozinha planejada em Águas Claras" },
     // { src: "assets/img/projetos/quarto-1.jpg", legenda: "Dormitório de casal no Plano Piloto" },
 ];
@@ -37,8 +40,6 @@ var AVALIACOES = [
         texto: "Transformaram minha sala. O projeto 3D ficou idêntico à realidade. Os montadores são muito caprichosos.",
     },
 ];
-
-var AMBIENTES = ["Cozinha", "Dormitório", "Sala e home theater", "Closet", "Escritório"];
 
 function $(id) {
     return document.getElementById(id);
@@ -160,41 +161,23 @@ $("rev").innerHTML = AVALIACOES.map(function (a) {
 }).join("");
 
 /* ---------- Pedido de orçamento ---------- */
-var ambiente = 0;
-
-AMBIENTES.forEach(function (nome, i) {
-    var botao = document.createElement("button");
-    botao.textContent = nome;
-    botao.setAttribute("aria-pressed", i === 0);
-    botao.onclick = function () {
-        ambiente = i;
-        document.querySelectorAll("#amb button").forEach(function (b, j) {
-            b.setAttribute("aria-pressed", j === i);
-        });
-        resumo();
-    };
-    $("amb").appendChild(botao);
-});
-
 function mensagem() {
     var nome = $("nm").value.trim();
     return (
         "Olá! " +
         (nome ? "Meu nome é " + nome + ". " : "") +
         "Quero um orçamento da Harmony." +
-        "\nAmbiente: " +
-        AMBIENTES[ambiente] +
-        "\nRegião: " +
+        "\nCidade: " +
         $("cid").value
     );
 }
 
 function resumo() {
-    var linhas = ["Ambiente: " + AMBIENTES[ambiente], "Região: " + $("cid").value];
-    if ($("nm").value.trim()) linhas.push("Nome: " + $("nm").value.trim());
+    var nome = $("nm").value.trim().replace(/</g, "&lt;");
+    var linhas = ["Nome: " + (nome || "—"), "Cidade: " + $("cid").value];
     $("resumo").innerHTML = linhas
         .map(function (t) {
-            return "<li>" + t.replace(/</g, "&lt;") + "</li>";
+            return "<li>" + t + "</li>";
         })
         .join("");
     $("send").href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(mensagem());

@@ -1,11 +1,12 @@
 /* ---------- Base ---------- */
 :root {
-    --vermelho: #d42d3c;
-    --vermelho-escuro: #b3202f;
-    --preto: #0d0d0d;
+    --vermelho: #9b1c26;
+    --vermelho-escuro: #7a141c;
+    --preto: #111111;
     --branco: #ffffff;
-    --cinza: #5b5b5b;
-    --linha: #e4e4e4;
+    --cinza: #555555;
+    --cinza-claro: #f3f3f2;
+    --linha: #e2e2e0;
 }
 * {
     box-sizing: border-box;
@@ -92,7 +93,7 @@ header {
     z-index: 50;
     background: var(--branco);
     border-bottom: 4px solid var(--vermelho);
-    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
 }
 .hd {
     display: flex;
@@ -131,7 +132,7 @@ nav .btn {
     min-height: 86vh;
     background:
         linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.4)),
-        url("../assets/img/fundo-sala.jpg") center / cover;
+        url("img/Escritorio.Webp") center / cover;
     color: var(--branco);
 }
 .hero .wrap {
@@ -168,6 +169,9 @@ nav .btn {
 .escuro {
     background: var(--preto);
     color: var(--branco);
+}
+.cinza-claro {
+    background: var(--cinza-claro);
 }
 .vermelho {
     background: var(--vermelho);
@@ -329,8 +333,7 @@ nav .btn {
     cursor: pointer;
 }
 .pontos button[aria-current="true"] {
-    background: var(--vermelho);
-    border-color: var(--vermelho);
+    background: var(--branco);
 }
 .carrossel.unico .seta,
 .carrossel.unico .pontos {
@@ -350,7 +353,7 @@ nav .btn {
     border: 1px solid var(--linha);
     border-top: 5px solid var(--vermelho);
     border-radius: 4px;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 .estrelas {
     margin-bottom: 10px;
@@ -388,27 +391,6 @@ nav .btn {
     display: block;
     margin-bottom: 10px;
     font-weight: 600;
-}
-.chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 26px;
-}
-.chips button {
-    padding: 10px 18px;
-    border: 2px solid var(--branco);
-    border-radius: 30px;
-    background: transparent;
-    color: var(--branco);
-    font:
-        600 15px Figtree,
-        sans-serif;
-    cursor: pointer;
-}
-.chips button[aria-pressed="true"] {
-    background: var(--branco);
-    color: var(--vermelho-escuro);
 }
 .quote input,
 .quote select {
@@ -475,10 +457,10 @@ footer {
     gap: 30px;
 }
 footer img {
-    height: 64px;
-    padding: 8px;
+    height: 100px;
+    padding: 10px;
     border-radius: 4px;
-    background: var(--branco);
+    background: var(--preto);
 }
 footer h4 {
     margin: 0 0 12px;

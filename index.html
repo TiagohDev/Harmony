@@ -24,7 +24,7 @@
         <header>
             <div class="wrap hd">
                 <a href="#topo" aria-label="Harmony, início">
-                    <img src="assets/img/logo.jpg" alt="Harmony Ambientes Planejados" />
+                    <img src="img/Logo_02.jpeg" alt="Harmony Ambientes Planejados" />
                 </a>
                 <nav>
                     <a href="#sobre">Sobre nós</a>
@@ -125,7 +125,7 @@
         </section>
 
         <!-- AVALIAÇÕES (os textos ficam no script.js) -->
-        <section class="blk" id="avaliacoes">
+        <section class="blk cinza-claro" id="avaliacoes">
             <div class="wrap">
                 <h2 class="titulo">O que nossos clientes dizem</h2>
                 <div class="rev" id="rev"></div>
@@ -140,15 +140,15 @@
         <!-- ORÇAMENTO -->
         <section class="blk vermelho quote" id="orcamento">
             <div class="wrap">
-                <h2 class="titulo">Peça seu orçamento em 30 segundos</h2>
+                <h2 class="titulo">Peça seu orçamento</h2>
                 <p class="sub">
-                    Escolha o ambiente e a região. Enviamos tudo pronto para o nosso WhatsApp.
+                    Informe seu nome e sua cidade. Enviamos tudo pronto para o nosso WhatsApp.
                 </p>
                 <div class="qgrid">
                     <div>
-                        <label>Ambiente</label>
-                        <div class="chips" id="amb"></div>
-                        <label for="cid">Onde você mora</label>
+                        <label for="nm">Seu nome</label>
+                        <input id="nm" placeholder="Como podemos te chamar?" autocomplete="name" />
+                        <label for="cid">Sua cidade</label>
                         <select id="cid">
                             <option>Plano Piloto</option>
                             <option>Águas Claras</option>
@@ -156,8 +156,6 @@
                             <option>Taguatinga</option>
                             <option>Outra cidade do DF</option>
                         </select>
-                        <label for="nm">Seu nome</label>
-                        <input id="nm" placeholder="Como podemos te chamar?" autocomplete="name" />
                     </div>
                     <div class="sum">
                         <h3>Resumo do pedido</h3>
@@ -198,7 +196,7 @@
         <footer id="contato">
             <div class="wrap">
                 <div class="fg">
-                    <img src="assets/img/logo.jpg" alt="Harmony" />
+                    <img src="img/logo.jpeg" alt="Harmony" />
                     <div>
                         <h4>Navegação</h4>
                         <a href="#sobre">Sobre nós</a>
