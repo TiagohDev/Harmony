@@ -1,6 +1,6 @@
 var ENDERECO = "Av. das Castanheiras, 980 — Lj A3 (Edif. Acqua Norte), Águas Claras, Brasília — DF"; 
-var TELEFONE = " (61) 3024-1695";
-var WHATSAPP = "556130241695"; 
+var TELEFONE = " (61) 9974-8461";
+var WHATSAPP = "556199748461"; 
 var EMAIL = "contato@harmonymoveis.com.br";
 var INSTAGRAM = "https://www.instagram.com/harmonyambientes";
 
