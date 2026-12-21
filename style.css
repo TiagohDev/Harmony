@@ -132,7 +132,7 @@ nav .btn {
     min-height: 86vh;
     background:
         linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.4)),
-        url("img/Escritorio.Webp") center / cover;
+        url("img/Escritorio.webp") center / cover;
     color: var(--branco);
 }
 .hero .wrap {
