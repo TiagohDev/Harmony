@@ -9,7 +9,7 @@ var GOOGLE_URL = "https://share.google/GBnnhuKpUiLVP4NCo";
 var FOTOS = [
     { src: "img/quarto.webp", legenda: "Roupeiro Com Led" },
     { src: "img/Cozinha.jpeg", legenda: "Cozinha" },
-    { src: "img/SetUp.Jpeg", legenda: "Escritorio" },
+    { src: "img/SetUp.jpeg", legenda: "Escritorio" },
     { src: "img/Sala_d_jantar.webp", legenda: "Sala de Jantar" },
     { src: "img/banheiro.Jpeg", legenda: "Banheiro" },
     { src: "img/Ap_01.webp", legenda: "Apartamento" },
