@@ -1,6 +1,3 @@
-/* =====================================================
-   CONFIGURAÇÕES: edite aqui os dados da Harmony
-   ===================================================== */
 var ENDERECO = "Av. das Castanheiras, 980 — Lj A3 (Edif. Acqua Norte), Águas Claras, Brasília — DF"; 
 var TELEFONE = " (61) 3024-1695";
 var WHATSAPP = "556130241695 "; 
@@ -9,7 +6,6 @@ var INSTAGRAM = "https://www.instagram.com/harmonyambientes";
 
 var GOOGLE_URL = "https://share.google/GBnnhuKpUiLVP4NCo";
 
-// Fotos do carrossel: coloque os arquivos em assets/img/projetos/ e adicione uma linha por foto
 var FOTOS = [
     { src: "img/quarto.webp", legenda: "Roupeiro Com Led" },
     { src: "img/cozinha.jpeg", legenda: "Cozinha" },
