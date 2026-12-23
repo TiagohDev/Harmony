@@ -61,16 +61,11 @@ var trilho = $("slides");
 
 trilho.innerHTML = FOTOS.map(function (foto, i) {
     return (
-        '<figure class="slide"><img src="' +
-        foto.src +
-        '" alt="' +
-        foto.legenda +
-        '"' +
-        (i ? ' loading="lazy"' : "") +
-        ' draggable="false" />' +
-        "<figcaption>" +
-        foto.legenda +
-        "</figcaption></figure>"
+        '<figure class="slide">' +
+        '<div class="fundo" style="background-image:url(\'' + foto.src + '\')"></div>' +
+        '<img src="' + foto.src + '" alt="' + foto.legenda + '"' +
+        (i ? ' loading="lazy"' : "") + ' draggable="false" />' +
+        "<figcaption>" + foto.legenda + "</figcaption></figure>"
     );
 }).join("");
 
