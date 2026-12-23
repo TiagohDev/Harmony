@@ -37,8 +37,4 @@ Harmony/
 ```
 
 
-## 📞 Contato
-
-**Harmony Ambientes Planejados** · Atendemos todo o Distrito Federal 🏙️
-
 © 2026 Harmony Ambientes Planejados. Todos os direitos reservados.
