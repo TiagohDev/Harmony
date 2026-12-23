@@ -7,13 +7,30 @@ var INSTAGRAM = "https://www.instagram.com/harmonyambientes";
 var GOOGLE_URL = "https://share.google/GBnnhuKpUiLVP4NCo";
 
 var FOTOS = [
-    { src: "img/quarto.webp", legenda: "Roupeiro Com Led" },
-    { src: "img/Cozinha.jpeg", legenda: "Cozinha" },
-    { src: "img/SetUp.jpeg", legenda: "Escritorio" },
-    { src: "img/Sala_d_jantar.webp", legenda: "Sala de Jantar" },
-    { src: "img/banheiro.jpeg", legenda: "Banheiro" },
-    { src: "img/Ap_01.webp", legenda: "Apartamento" },
-]
+    { src: "img/Ap_01.webp", legenda: "Sala integrada com painel e rack" },
+    { src: "img/rack_painel.jpeg", legenda: "Painel de TV com rack e detalhe em madeira" },
+    { src: "img/rack_painel_02.jpeg", legenda: "Móvel planejado sob a escada com painel de TV" },
+    { src: "img/rack_prateleira.jpeg", legenda: "Rack suspenso com prateleira e torre" },
+    { src: "img/painel.jpeg", legenda: "Parede revestida com Paineis e porta oculta" },
+    { src: "img/Sala_d_jantar.webp", legenda: "Sala de jantar com iluminação em LED" },
+    { src: "img/Cozinha.jpeg", legenda: "Cozinha gourmet integrada à sala" },
+    { src: "img/cozinha_02.jpeg", legenda: "Cozinha em U com nichos em madeira" },
+    { src: "img/cozinha_003.jpeg", legenda: "Cozinha branca com detalhe ripado" },
+    { src: "img/ninchos.jpeg", legenda: "Nichos em madeira com iluminação em LED" },
+    { src: "img/cristaleira.jpeg", legenda: "Cristaleira com portas de vidro" },
+    { src: "img/quarto.webp", legenda: "Dormitório com cabeceira iluminada e roupeiro de canto" },
+    { src: "img/roupeiro_01.jpeg", legenda: "Roupeiro em L com portas de espelho" },
+    { src: "img/roupeiro_02.jpeg", legenda: "Roupeiro com portas de moldura e puxadores dourados" },
+    { src: "img/roupeiro_03.jpeg", legenda: "Roupeiro com gavetas amplas e portas até o teto" },
+    { src: "img/roupeiro_04.jpeg", legenda: "Roupeiro com nichos, cabideiros e gavetas" },
+    { src: "img/banheiro.jpeg", legenda: "Banheiro com nicho iluminado em LED" },
+    { src: "img/banheiro_02.jpeg", legenda: "Banheiro com armario ripado com espelheira e LED" },
+    { src: "img/banheiro_03.jpeg", legenda: "Armário suspenso de banheiro com gavetas e nicho central" },
+    { src: "img/SetUp.jpeg", legenda: "Home office com bancada longa e armários suspensos" },
+    { src: "img/Escritorio.webp", legenda: "Escritório corporativo planejado" },
+    { src: "img/canto_gato.jpeg", legenda: "Cantinho planejado para gatos" },
+
+    ]
 
 // Avaliações: copie do Google o nome, a nota e o texto de cada cliente.
 // Quando forem avaliações reais do Google, mude FONTE_GOOGLE para true.
