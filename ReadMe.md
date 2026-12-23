@@ -1,42 +1,44 @@
-# 🪑 Harmony | Ambientes Planejados
+# 🪑 Harmony – Ambientes Planejados
 
-> **Transformando espaços em verdadeiros lares através de marcenaria de alto padrão e design inteligente.**
+Vitrine digital da **Harmony**, marcenaria de móveis planejados sob medida no Distrito Federal. Apresenta a empresa, mostra fotos de projetos reais e leva o cliente direto ao WhatsApp com o orçamento pronto.
 
+## 🌐 Veja o site aqui:
+ 
+🔗 **Site:** (https://tiagohdev.github.io/Harmony/)
 
-Uma vitrine digital desenvolvida para a **Harmony**, uma empresa de móveis planejados sediada no Distrito Federal. O projeto foca em uma identidade visual premium, utilizando tons sofisticados e um layout totalmente responsivo.
+## ✨ Funcionalidades
 
----
+- 🏠 **Início** com foto de fundo e chamadas para ação
+- 👥 **Sobre nós** e números da empresa
+- 📸 **Carrossel de projetos** com fotos reais, legendas e passagem automática
+- ⭐ **Avaliações** de clientes
+- 💬 **Orçamento pelo WhatsApp** (nome e cidade)
+- 📍 **Localização** com mapa do Google
+- 📱 **Responsivo** para computador, tablet e celular
 
-## ✨ Destaques e Funcionalidades
-
-- **🖼️ Hero Section Imersiva:** Fundo com efeito *parallax* em tons de cinza, destacando os textos e a proposta de valor da marca.
-- **📱 100% Responsivo:** Adaptação perfeita para celulares, tablets e desktops utilizando Flexbox.
-- **🎠 Carrossel Interativo:** Exibição de projetos recentes com transições suaves e zoom dinâmico ao passar o mouse, construído com Vanilla JS.
-- **🔍 Efeito Glassmorphism:** Cards de estatísticas e avaliações com fundo semi-transparente, desfoque (blur) e bordas sutis.
-- **🎨 Identidade Visual Forte:** Tipografia elegante (*Playfair Display* e *Segoe UI*) contrastando com a paleta oficial da loja (Vermelho, Cinza, Preto e Branco).
-
----
-
-## 🛠️ Tecnologias Utilizadas
+## 🛠️ Tecnologias
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Font Awesome](https://img.shields.io/badge/Font_Awesome-528DD7?style=for-the-badge&logo=fontawesome&logoColor=white)
+![Google Fonts](https://img.shields.io/badge/Google_Fonts-4285F4?style=for-the-badge&logo=googlefonts&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 
-O projeto foi construído "do zero" (Vanilla) para garantir máxima performance e controle total sobre o código:
+## 📁 Estrutura
 
-*   **HTML5:** Semântica e estruturação do conteúdo.
-*   **CSS3:** Estilização global, variáveis nativas (`:root`), Flexbox e animações (`transitions`, `transform`).
-*   **JavaScript (Vanilla):** Lógica do carrossel de imagens e interatividade.
-*   **FontAwesome:** Ícones vetorizados no rodapé (WhatsApp, Instagram, Email).
-*   **Google Fonts:** Tipografia premium para os títulos.
+```
+Harmony/
+├── index.html
+├── style.css
+├── script.js
+├── img/
+└── README.md
+```
 
----
 
-## 🚀 Como Executar o Projeto
+## 📞 Contato
 
-Como o projeto é estático e baseado no lado do cliente (Front-end), não é necessário instalar dependências.
+**Harmony Ambientes Planejados** · Atendemos todo o Distrito Federal 🏙️
 
-1. **Clone este repositório** para a sua máquina local:
-   ```bash
-   git clone [https://github.com/SEU_USUARIO/nome-do-repositorio.git](https://github.com/SEU_USUARIO/nome-do-repositorio.git)
+© 2026 Harmony Ambientes Planejados. Todos os direitos reservados.
