@@ -77,7 +77,12 @@
                     </li>
                     <li>
                         <strong>MDF de qualidade</strong>
-                        <span>Materiais escolhidos para durar.</span>
+                        <span>MDFs da melhores marcas: 
+                            Duratex, Guararapes, Arauco, Berneck. +</span>
+                    </li>
+                    <li>
+                         <strong>Ferragens de primeira linha</strong>
+                         <span>Dobradiças e corrediças de qualidade: HD Ferragens.</span>
                     </li>
                     <li>
                         <strong>Montagem caprichada</strong>
@@ -85,7 +90,7 @@
                     </li>
                     <li>
                         <strong>Garantia</strong>
-                        <span>Satisfação do primeiro contato à entrega.</span>
+                        <span>Satisfação do primeiro contato até à entrega.</span>
                     </li>
                 </ul>
             </div>
@@ -137,36 +142,76 @@
             </div>
         </section>
 
-        <!-- ORÇAMENTO -->
-        <section class="blk vermelho quote" id="orcamento">
-            <div class="wrap">
-                <h2 class="titulo">Peça seu orçamento</h2>
-                <p class="sub">
-                    Informe seu nome e sua cidade. Enviamos tudo pronto para o nosso WhatsApp.
-                </p>
-                <div class="qgrid">
-                    <div>
-                        <label for="nm">Seu nome</label>
-                        <input id="nm" placeholder="Como podemos te chamar?" autocomplete="name" />
-                        <label for="cid">Sua cidade</label>
-                        <select id="cid">
-                            <option>Plano Piloto</option>
-                            <option>Águas Claras</option>
-                            <option>Noroeste</option>
-                            <option>Taguatinga</option>
-                            <option>Outra cidade do DF</option>
-                        </select>
-                    </div>
-                    <div class="sum">
-                        <h3>Resumo do pedido</h3>
-                        <ul id="resumo"></ul>
-                        <a class="btn btn-preto" id="send" href="#" target="_blank" rel="noopener">
-                            Enviar pelo WhatsApp
-                        </a>
-                    </div>
-                </div>
+<!-- ORÇAMENTO -->
+<section class="blk vermelho quote" id="orcamento" aria-labelledby="orcamento-titulo">
+    <div class="wrap">
+        <h2 class="titulo" id="orcamento-titulo">Peça seu orçamento</h2>
+        <p class="sub">
+            Informe seu nome e sua cidade. Enviamos tudo pronto para o nosso WhatsApp.
+        </p>
+
+        <div class="qgrid">
+            <div class="campos">
+                <label for="nm">Seu nome</label>
+                <input
+                    id="nm"
+                    name="nome"
+                    type="text"
+                    placeholder="Como podemos te chamar?"
+                    autocomplete="name"
+                    maxlength="60"
+                    required
+                />
+
+                <label for="cid">Sua cidade</label>
+                <select id="cid" name="cidade" autocomplete="address-level2" required>
+                    <option value="" disabled selected>Selecione sua cidade</option>
+                    <option>Águas Claras</option>
+                    <option>Arniqueira</option>
+                    <option>Candangolândia</option>
+                    <option>Cruzeiro</option>
+                    <option>Guará</option>
+                    <option>Itapoã</option>
+                    <option>Jardim Botânico</option>
+                    <option>Lago Norte</option>
+                    <option>Lago Sul</option>
+                    <option>Noroeste</option>
+                    <option>Núcleo Bandeirante</option>
+                    <option>Paranoá</option>
+                    <option>Park Way</option>
+                    <option>Planaltina</option>
+                    <option>Plano Piloto</option>
+                    <option>Recanto das Emas</option>
+                    <option>Riacho Fundo</option>
+                    <option>Riacho Fundo II</option>
+                    <option>Samambaia</option>
+                    <option>SCIA/Estrutural</option>
+                    <option>SIA</option>
+                    <option>Sobradinho</option>
+                    <option>Sobradinho II</option>
+                    <option>Sudoeste/Octogonal</option>
+                    <option>Taguatinga</option>
+                    <option>Vicente Pires</option>
+                    <option>Outra cidade do DF</option>
+                </select>
             </div>
-        </section>
+
+            <div class="sum">
+                <h3>Resumo do pedido</h3>
+                <ul id="resumo" aria-live="polite"></ul>
+                <a
+                    class="btn btn-preto"
+                    id="send"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Enviar pelo WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
 
         <!-- LOCALIZAÇÃO (o endereço fica no script.js) -->
         <section class="blk" id="localizacao">
