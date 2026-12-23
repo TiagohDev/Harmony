@@ -581,3 +581,9 @@ footer a:hover {
         scroll-behavior: auto !important;
     }
 }
+
+@media (max-width: 820px) {
+    .pontos {
+        display: none;
+    }
+}
